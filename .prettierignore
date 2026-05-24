@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.mastra/
+.turbo/
+*.lance/
+.lancedb/
+package-lock.json

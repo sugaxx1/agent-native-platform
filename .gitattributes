@@ -1,0 +1,28 @@
+# Normalize line endings in the repo to LF. Windows checkouts still get CRLF
+# in the working tree via core.autocrlf, but committed blobs stay LF.
+* text=auto eol=lf
+
+# Explicit text files (in case detection is ambiguous)
+*.ts        text eol=lf
+*.tsx       text eol=lf
+*.js        text eol=lf
+*.cjs       text eol=lf
+*.mjs       text eol=lf
+*.json      text eol=lf
+*.md        text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.html      text eol=lf
+*.css       text eol=lf
+
+# Shell scripts must keep LF
+*.sh        text eol=lf
+
+# Binary files
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.pdf       binary
+*.lance     binary
